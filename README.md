@@ -1,33 +1,46 @@
-# ATM Console Application (Core Java)
+# ATM Console Application
 
-##  Description
-A console-based ATM application developed using Core Java and Object-Oriented Programming principles.  
-The system allows users to securely authenticate using ID and PIN and perform common banking operations.
+ATM Console Application is a Core Java project that simulates common banking operations in a terminal-based interface. It was built as an object-oriented programming exercise focused on clean separation between users, bank operations, and ATM interactions.
 
-##  Features
-- Secure user authentication (User ID & PIN)
-- Check account balance
-- Deposit money
-- Withdraw money
-- Transfer funds between users
-- View transaction history
-- Clean console-based menu
+## Features
 
-##  Technologies Used
-- Java (Core Java)
-- OOP Concepts
-- Console I/O
+- User authentication with ID and PIN
+- Balance inquiry
+- Deposit and withdrawal flows
+- Fund transfer between users
+- Transaction history tracking
+- Menu-driven console interaction
 
-##  How to Run
-1. Clone the repository
-2. Open in any Java IDE (IntelliJ / Eclipse)
-3. Run `Main.java`
+## Tech Stack
 
-## Learning Outcomes
-- Practical use of OOP concepts
-- Handling user authentication
-- Transaction management logic
-- Clean code structure
+- Java
+- Maven
+- Object-oriented design
 
-## 👨‍ Author
-**Parikshit Chauhan**
+## Project Structure
+
+```text
+src/
+`-- src/main/java/org/example/
+    |-- ATM.java
+    |-- Bank.java
+    |-- Main.java
+    `-- User.java
+```
+
+## Run Locally
+
+1. Open the project in IntelliJ IDEA or another Java IDE.
+2. Build the project with Maven if needed.
+3. Run `org.example.Main`.
+
+## Learning Goals
+
+- Applying OOP concepts in a small banking domain
+- Designing reusable Java classes
+- Managing console input and menu flows
+- Organizing simple business logic in a maintainable way
+
+## Author
+
+Parikshit Chauhan
